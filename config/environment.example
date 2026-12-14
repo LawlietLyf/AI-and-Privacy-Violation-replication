@@ -1,0 +1,15 @@
+# Explicit selection: azure or openrouter. Public CLI and tuned inference also accept openai.
+API_PROVIDER=
+# Azure: exact deployment name in AZURE_OPENAI_MODEL for CONFIG scripts;
+# pass the deployment name to --model for the public CLI scripts.
+AZURE_OPENAI_API_KEY=
+AZURE_OPENAI_ENDPOINT=
+OPENAI_API_VERSION=
+AZURE_OPENAI_MODEL=
+# OpenRouter: full provider/model ID for CONFIG scripts; --model for public CLI.
+OPENROUTER_API_KEY=
+OPENROUTER_MODEL=
+# Original OpenAI-compatible CLI and deployed fine-tuned model endpoint.
+OPENAI_API_KEY=
+OPENAI_BASE_URL=
+OPENAI_MODEL=
